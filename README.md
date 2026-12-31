@@ -16,7 +16,7 @@
 
 </div>
 
-[![](https://visitcount.itsvg.in/api?id=gaminbhoot&icon=0&color=0)](https://visitcount.itsvg.in)
+![Profile views](https://komarev.com/ghpvc/?username=gaminbhoot&color=6E40C9&style=flat)
 
 ## Tech Stack
 
@@ -55,8 +55,8 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=gaminbhoot&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gaminbhoot&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
+<img src="./profile/stats.svg" height="170"/>
+<img src="./profile/top-langs.svg" height="170"/>
 
 </div>
 
