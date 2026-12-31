@@ -16,7 +16,11 @@
 
 </div>
 
+<div align="center">
+
 ![Profile views](https://komarev.com/ghpvc/?username=gaminbhoot&color=6E40C9&style=flat)
+
+</div>
 
 ## Tech Stack
 
